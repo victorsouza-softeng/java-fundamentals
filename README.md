@@ -19,6 +19,9 @@ Repository dedicated to learning Java programming fundamentals.
 - Variables and data types
 - Variable naming conventions
 - String concatenation
+- Arithmetic operators
+- Integer division and remainder
+- Basic code refactoring
 
 ## Author
 
