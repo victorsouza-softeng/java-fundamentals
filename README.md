@@ -16,6 +16,9 @@ Repository dedicated to learning Java programming fundamentals.
 - Java program structure
 - Console output
 - Git version control
+- Variables and data types
+- Variable naming conventions
+- String concatenation
 
 ## Author
 
