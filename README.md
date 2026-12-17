@@ -13,7 +13,7 @@ Repository dedicated to learning Java programming fundamentals.
 
 ## Topics Covered
 
-- Java profram structure
+- Java program structure
 - Console output
 - Git version control
 
